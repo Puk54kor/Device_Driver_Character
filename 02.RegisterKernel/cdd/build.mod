@@ -1,0 +1,2 @@
+./init.o
+./clean.o
